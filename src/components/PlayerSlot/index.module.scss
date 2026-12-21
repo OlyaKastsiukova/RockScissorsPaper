@@ -1,0 +1,58 @@
+$card-width: 220px;
+$card-radius: 20px;
+$color-muted: #aaa59e;
+$color-dark: #1e1e22;
+$color-name: #6b6b70;
+
+.player {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+}
+
+.card {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: $card-width;
+    aspect-ratio: 1 / 1.2;
+    border-radius: $card-radius;
+}
+
+.cardPick {
+    border: 3px dashed #d4d0c8;
+    color: $color-muted;
+
+    .icon {
+        font-size: 88px;
+        font-weight: 900;
+        line-height: 1;
+    }
+}
+
+.cardSealed {
+    background-color: $color-dark;
+    color: #ffffff;
+
+    .icon {
+        font-size: 72px;
+    }
+}
+
+.label {
+    position: absolute;
+    bottom: 24px;
+    left: 0;
+    right: 0;
+    text-align: center;
+    font-size: 22px;
+    font-weight: 700;
+}
+
+.name {
+    color: $color-name;
+    font-size: 18px;
+    font-weight: 600;
+}
