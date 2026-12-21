@@ -1,0 +1,25 @@
+.chat {
+    height: 100%;
+}
+
+.messages {
+    flex: 1;
+    overflow-y: auto;
+}
+
+.message {
+    max-width: 85%;
+    padding: 8px 12px;
+    border-radius: 12px;
+    white-space: pre-wrap;
+}
+
+.user {
+    align-self: flex-end;
+    background-color: #e8f2fc;
+}
+
+.bot {
+    align-self: flex-start;
+    background-color: #f7f7f8;
+}

@@ -1,0 +1,24 @@
+.result {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 24px;
+
+    .title {
+        margin: 0;
+        font-size: 48px;
+        font-weight: 900;
+    }
+
+    .win {
+        color: #2e9e5b;
+    }
+
+    .lose {
+        color: #d24e2a;
+    }
+
+    .draw {
+        color: #6b6b70;
+    }
+}

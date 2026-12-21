@@ -1,0 +1,25 @@
+$color-accent: #d24e2a;
+$color-accent-hover: #b8401f;
+
+.title {
+    font-size: 24px;
+    font-weight: 600;
+}
+
+.content {
+    padding-top: 8px;
+}
+
+.counter {
+    padding: 14px 24px;
+    border-radius: 16px;
+    font-size: 18px;
+}
+
+.saveButton {
+    background-color: $color-accent;
+
+    &:hover {
+        background-color: $color-accent-hover !important;
+    }
+}
